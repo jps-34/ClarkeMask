@@ -1,5 +1,7 @@
 # ClarkeMask
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25494632.svg)](https://doi.org/10.5281/zenodo.25494632)
+
 **<ins>Version 0.3.0 changes the method of the masking in WBPP, and where it is selected. It no
 longer uses an Event Script: in WBPP, *Pipeline* tab, untick *Event Script* and select
 `ClarkeMask-PipelineBuilder.js` under *Pipeline builder* instead. WBPP's own files are no longer
