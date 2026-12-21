@@ -1,6 +1,6 @@
 # ClarkeMask
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25494632.svg)](https://doi.org/10.5281/zenodo.25494632)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25494632.svg)](https://doi.org/10.5281/zenodo.25494632) [![First published](https://img.shields.io/badge/first%20published-2026--10--27-blue)](https://doi.org/10.5281/zenodo.25494633)
 
 **<ins>La version 0.3.0 change la méthode du masquage dans WBPP, et l'endroit où on le choisit. Il
 n'utilise plus d'Event Script : dans WBPP, onglet *Pipeline*, décocher *Event Script* et choisir
