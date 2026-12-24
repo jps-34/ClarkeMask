@@ -5,7 +5,7 @@
       <p>Add https://jps-34.github.io/ClarkeMask/ under Resources &gt; Updates &gt; Manage Repositories.</p>
    </description>
    <platform os="all" arch="noarch" version="1.9.6:1.9.99">
-      <package fileName="ClarkeMask-0.3.1-PI196.zip" sha1="f2844865b3a7d2b4b78d791760e25ed88fb0e3b6" type="script" releaseDate="20261126" serverURL="https://jps-34.github.io/ClarkeMask/">
+      <package fileName="ClarkeMask-0.3.1-PI196.zip" sha1="f2844865b3a7d2b4b78d791760e25ed88fb0e3b6" type="script" releaseDate="20261126" serverURL="https://cdn.jsdelivr.net/gh/jps-34/ClarkeMask@v0.3.1/docs/">
          <title>ClarkeMask 0.3.1 (PixInsight 1.9.6 and later)</title>
          <description>
             <p>Masks geostationary satellite trails in registered light frames, so that integration rejects them pixel by pixel. Runs inside WBPP as a pipeline builder, right after registration, on masked copies, or standalone from the Script menu. Never modifies the original, calibrated or registered frames. Parallel detection on all processors. English or French interface.</p>
@@ -14,4 +14,4 @@
       </package>
    </platform>
 </xri>
-<Signature developerId="jps-34" timestamp="2026-11-26T21:20:35.430Z" encoding="Base64">S7UfvbLk4o+K5zwn6sXky4HhLUJik/BRB7H8yG1ma08axRr9WJmwhdXAQzIhClNAhfM5JiEzBRHNBvXgThlMBw==</Signature>
+<Signature developerId="jps-34" timestamp="2026-12-24T22:16:03.536Z" encoding="Base64">DMeqdJ1MIqJqU7vc2NcYQYeDsJxa/GZsgd+BKL9GbJUr2XZp1ye+IJ7wMrV1XvglDvknktefPS1L+EfLTduSBA==</Signature>

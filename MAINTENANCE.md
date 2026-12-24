@@ -13,6 +13,10 @@ packaged, installed or run by the script.
 * **Publication**: only a final, validated version goes to the public GitHub repository
   `jps-34/ClarkeMask`, whose GitHub Pages site serves the PixInsight update repository from
   `docs/`: `https://jps-34.github.io/ClarkeMask/`.
+  `updates.xri` is served by GitHub Pages; its `serverURL` makes PixInsight download the archive from
+  jsDelivr, at the release tag, because jsDelivr publishes download counts and GitHub Pages does not.
+  Push `main` and the tag together: without the tag on GitHub the archive cannot be downloaded.
+  Counts: `https://data.jsdelivr.com/v1/stats/packages/gh/jps-34/ClarkeMask/versions`.
 
 ### First publication on GitHub (done in 0.2.4, kept for reference)
 
